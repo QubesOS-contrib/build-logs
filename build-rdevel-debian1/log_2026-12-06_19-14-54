@@ -1,0 +1,24 @@
+2026-12-06 19:14:54.399314 +0000 > starting log
+2026-12-06 19:14:54.399711 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-06 19:14:54.399726 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-06 19:14:54.399734 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-06 19:14:54.399741 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-06 19:14:54.399747 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>>   contrib-configs.[0m
+2026-12-06 19:14:54.399754 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>>     commit-hash: d99b63a9b1f8bc064aa6f61264fa9a7c3c4b442c.[0m
+2026-12-06 19:14:54.399765 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>>     source-hash: 07fe14960c1211b4d3dc055a4402692501e2e7b54ea8f5c8079600fc6f51b9f5660e93bef460d7086f0b2be305a7cae1b6152fd11ac92faf741df864f5dd160a.[0m
+2026-12-06 19:14:54.399774 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-06 19:14:54.399783 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-debian-12.amd64>, <QubesDistribution vm-debian-13.amd64>, <QubesDistribution vm-debian-14.amd64>].[0m
+2026-12-06 19:14:54.399789 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-06 19:14:54.399796 +0000 build-rdevel-debian1: .[38;5;246m20:14:45 .[96m[qb.fetch.contrib-configs] .[0mcontrib-configs: source already fetched. Updating..[0m
+2026-12-06 19:14:57.080537 +0000 build-rdevel-debian1: .[38;5;246m20:14:57 .[96m[qb.fetch.contrib-configs.fetch] .[0mUsing executor qubes:disp1593..[0m
+2026-12-06 19:14:57.080606 +0000 build-rdevel-debian1: .[38;5;246m20:14:57 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp1593 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS-contrib/qubes-contrib-configs.git /builder/contrib-configs /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 9FA64B92F95E706BF28E2CA6484010B5CDC576E2 --maintainer 77EEEF6D0386962AEA8CF84A9B8273F80AC219E6'.[0m
+2026-12-06 19:15:02.295803 +0000 build-rdevel-debian1: .[38;5;246m20:15:02 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-06 19:15:02.295874 +0000 build-rdevel-debian1: .[38;5;246m20:15:02 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m---> Good tag 6cbedfa98104d73d283ca8a4ba1ff528af5975b3..[0m
+2026-12-06 19:15:02.295886 +0000 build-rdevel-debian1: .[38;5;246m20:15:02 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-06 19:15:02.295896 +0000 build-rdevel-debian1: .[38;5;246m20:15:02 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m--> Merging....[0m
+2026-12-06 19:15:04.095109 +0000 build-rdevel-debian1: .[38;5;246m20:15:04 .[96m[qb.fetch.contrib-configs] .[0mLog file: /home/user/builder-devel/logs/20261206T191445-contrib-configs.log.[0m
+2026-12-06 19:15:04.099479 +0000 build-rdevel-debian1: .[38;5;246m20:15:04 .[96m[qb.fetch.contrib-configs] .[38;5;246m['cd -- /builder', "git -C /builder/contrib-configs rev-parse 'HEAD^{}' >> hash", "git -C /builder/contrib-configs tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-06 19:15:16.672352 +0000 build-rdevel-debian1: .[38;5;246m20:15:16 .[96m[qb.fetch.contrib-configs.fetch] .[0mUsing executor qubes:disp6495..[0m
+2026-12-06 19:15:16.672449 +0000 build-rdevel-debian1: .[38;5;246m20:15:16 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp6495 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/contrib-configs rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/contrib-configs tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-06 19:15:20.454725 +0000 build-rdevel-debian1: .[38;5;246m20:15:20 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-06 19:15:20.454771 +0000 > closing log
