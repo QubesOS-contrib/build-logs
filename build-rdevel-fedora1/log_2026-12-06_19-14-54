@@ -1,0 +1,24 @@
+2026-12-06 19:14:54.397708 +0000 > starting log
+2026-12-06 19:14:54.399808 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-06 19:14:54.399829 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-06 19:14:54.399838 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-06 19:14:54.399844 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-06 19:14:54.399851 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>>   contrib-configs.[0m
+2026-12-06 19:14:54.399858 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>>     commit-hash: d99b63a9b1f8bc064aa6f61264fa9a7c3c4b442c.[0m
+2026-12-06 19:14:54.399868 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>>     source-hash: 07fe14960c1211b4d3dc055a4402692501e2e7b54ea8f5c8079600fc6f51b9f5660e93bef460d7086f0b2be305a7cae1b6152fd11ac92faf741df864f5dd160a.[0m
+2026-12-06 19:14:54.399877 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-06 19:14:54.399884 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[38;5;246m>>   [<QubesDistribution host-fedora-41.x86_64>].[0m
+2026-12-06 19:14:54.399890 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-06 19:14:54.399897 +0000 build-rdevel-fedora1: .[38;5;246m20:14:52 .[96m[qb.fetch.contrib-configs] .[0mcontrib-configs: source already fetched. Updating..[0m
+2026-12-06 19:15:06.266697 +0000 build-rdevel-fedora1: .[38;5;246m20:15:06 .[96m[qb.fetch.contrib-configs.fetch] .[0mUsing executor qubes:disp1136..[0m
+2026-12-06 19:15:06.267010 +0000 build-rdevel-fedora1: .[38;5;246m20:15:06 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp1136 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS-contrib/qubes-contrib-configs.git /builder/contrib-configs /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 9FA64B92F95E706BF28E2CA6484010B5CDC576E2 --maintainer 77EEEF6D0386962AEA8CF84A9B8273F80AC219E6'.[0m
+2026-12-06 19:15:11.037001 +0000 build-rdevel-fedora1: .[38;5;246m20:15:10 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-06 19:15:11.037053 +0000 build-rdevel-fedora1: .[38;5;246m20:15:10 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m---> Good tag 6cbedfa98104d73d283ca8a4ba1ff528af5975b3..[0m
+2026-12-06 19:15:11.037123 +0000 build-rdevel-fedora1: .[38;5;246m20:15:10 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-06 19:15:11.037140 +0000 build-rdevel-fedora1: .[38;5;246m20:15:10 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m--> Merging....[0m
+2026-12-06 19:15:12.772275 +0000 build-rdevel-fedora1: .[38;5;246m20:15:12 .[96m[qb.fetch.contrib-configs] .[0mLog file: /home/user/builder-devel/logs/20261206T191451-contrib-configs.log.[0m
+2026-12-06 19:15:12.775488 +0000 build-rdevel-fedora1: .[38;5;246m20:15:12 .[96m[qb.fetch.contrib-configs] .[38;5;246m['cd -- /builder', "git -C /builder/contrib-configs rev-parse 'HEAD^{}' >> hash", "git -C /builder/contrib-configs tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-06 19:15:23.154568 +0000 build-rdevel-fedora1: .[38;5;246m20:15:23 .[96m[qb.fetch.contrib-configs.fetch] .[0mUsing executor qubes:disp4392..[0m
+2026-12-06 19:15:23.154638 +0000 build-rdevel-fedora1: .[38;5;246m20:15:23 .[96m[qb.fetch.contrib-configs.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp4392 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/contrib-configs rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/contrib-configs tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-06 19:15:24.917960 +0000 build-rdevel-fedora1: .[38;5;246m20:15:24 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-06 19:15:24.918004 +0000 > closing log
